@@ -1,0 +1,35 @@
+# Visual Studio build outputs
+Debug/
+Release/
+x64/
+x86/
+build/
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.iobj
+*.ipdb
+*.log
+*.tlog
+*.lastbuildstate
+*.recipe
+*.FileListAbsolute.txt
+*.aps
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+
+# Visual Studio user settings
+.vs/
+*.user
+*.suo
+
+# Runtime generated
+imgui.ini
+Thumbs.db
+.DS_Store
+
+# vcpkg
+vcpkg_installed/
